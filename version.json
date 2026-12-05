@@ -1,5 +1,5 @@
 {
-  "version": "8.5.0",
-  "notes": "v8.5.0: añade notificaciones de nuevas versiones al iniciar, acceso al manifiesto público y mejoras en la gestión RMA y la tasa BCV. Descarga el paquete y reemplaza la carpeta de la aplicación conservando tus datos locales.",
+  "version": "8.5.1",
+  "notes": "v8.5.1: agrega Negro AMOLED como tema personalizable, sin cambiar la preferencia visual ya guardada. Descarga el paquete y reemplaza la carpeta de la aplicación conservando tus datos locales.",
   "downloadUrl": "https://drive.google.com/file/d/1Id_745obgiqW_7ltcUnNZD_0q58VMbpI/view?usp=drive_link"
 }
