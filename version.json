@@ -1,6 +1,6 @@
 {
-    "version":  "8.5.8",
-    "notes":  "v8.5.8: corrige Nota de Entrega 1x1 e instala actualizaciones de forma nativa y portable.",
-    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.8/GestorFormatosAutomatizados_v8.5.8_portable_win-x64.zip",
-    "sha256":  "b89716023009f218d18be2f4cac610af1d172796b12aa355baea2f48a9ffa992"
+    "version":  "8.5.9",
+    "notes":  "v8.5.9: actualizacion portable con mejoras y correcciones.",
+    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.9/GestorFormatosAutomatizados_v8.5.9_portable_win-x64.zip",
+    "sha256":  "9c1307857dae1ae48fe2b78d8f313b7707f8d044670212b324f094bf8a83298e"
 }
