@@ -1,5 +1,6 @@
 {
-  "version": "8.5.1",
-  "notes": "v8.5.1: agrega Negro AMOLED como tema personalizable, sin cambiar la preferencia visual ya guardada. Descarga el paquete y reemplaza la carpeta de la aplicación conservando tus datos locales.",
-  "downloadUrl": "https://drive.google.com/file/d/1Id_745obgiqW_7ltcUnNZD_0q58VMbpI/view?usp=drive_link"
+    "version":  "8.5.3",
+    "notes":  "v8.5.3: incluye Nota de Entrega 1x1 y actualizaciones directas desde GitHub Releases.",
+    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.3/GestorFormatosAutomatizados_v8.5.3_portable_win-x64.zip",
+    "sha256":  "c42d050fd7558317e9e37f2b354ecc212182077e225f933388cb12caffac8c75"
 }
