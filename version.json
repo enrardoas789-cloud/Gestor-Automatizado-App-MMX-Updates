@@ -1,6 +1,6 @@
 {
-    "version":  "8.5.4",
-    "notes":  "v8.5.4: corrige la sobrescritura de archivos al instalar actualizaciones desde la aplicacion.",
-    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.4/GestorFormatosAutomatizados_v8.5.4_portable_win-x64.zip",
-    "sha256":  "02df574b0b70adea2e5d8ad700cde82d263a9dadad7cdc94ccdc8851e82176bd"
+    "version":  "8.5.5",
+    "notes":  "v8.5.5: actualizacion portable con mejoras y correcciones.",
+    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.5/GestorFormatosAutomatizados_v8.5.5_portable_win-x64.zip",
+    "sha256":  "bb11ce2cd0d8f32a4df30ce476890a1d51b2b6edf8bb6a52b7fdd3a79d84f5cf"
 }
