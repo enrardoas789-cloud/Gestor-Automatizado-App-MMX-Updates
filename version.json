@@ -1,6 +1,6 @@
 {
-    "version":  "8.5.12",
-    "notes":  "v8.5.12: actualizacion portable con mejoras y correcciones.",
-    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.12/GestorFormatosAutomatizados_v8.5.12_portable_win-x64.zip",
-    "sha256":  "8b38aa40c95074ab6a70b97bfe0223dfbdb08fb0bbca3f34c07c3c2430a7e9a5"
+    "version":  "8.5.13",
+    "notes":  "v8.5.13: muestra el calculo de diferencias RMA y conserva separadas las tasas historica de compra y vigente del cambio.",
+    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.13/GestorFormatosAutomatizados_v8.5.13_portable_win-x64.zip",
+    "sha256":  "ea370d6b368f282e8b3031bbac5b8db96f2bc938ad912512f1d657221e0c1489"
 }
