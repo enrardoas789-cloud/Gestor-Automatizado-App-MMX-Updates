@@ -1,6 +1,6 @@
 {
-    "version":  "8.5.10",
-    "notes":  "v8.5.10: automatiza la deteccion bancaria por cuenta y completa la firma de Nota 1x1.",
-    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.10/GestorFormatosAutomatizados_v8.5.10_portable_win-x64.zip",
-    "sha256":  "464e4e4ac382170962a6073456911b22732ed8c0cb756d7e5698243f0d8607f2"
+    "version":  "8.5.11",
+    "notes":  "v8.5.11: actualizacion portable con mejoras y correcciones.",
+    "downloadUrl":  "https://github.com/enrardoas789-cloud/Gestor-Automatizado-App-MMX-Updates/releases/download/v8.5.11/GestorFormatosAutomatizados_v8.5.11_portable_win-x64.zip",
+    "sha256":  "9eddc3117d3c688443df2e5b802271aea5f423f7e61e135093ffa294e49e10f9"
 }
